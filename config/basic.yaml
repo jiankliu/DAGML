@@ -1,0 +1,22 @@
+CSV_PATH: "./data/curated_dataset/curated_dataset_final.csv"
+MODEL_SAVE_PATH: "./outputs/basic"
+
+BATCH_SIZE: 128
+LR: 1e-3
+EPOCHS: 50
+DROPOUT: 0.1
+
+PROT_DIM: 4352
+LIG_DIM: 300
+HIDDEN_DIM: 512
+NUM_HEADS: 4
+
+MAX_DOMAINS: 7 
+
+model_type: 'basic'
+
+GEARNET_PATH: 'ESM-GearNet'
+ESM_PATH: "ESM-GearNet"
+GEARNET_CKPT: "ESM-GearNet/mc_esm_gearnet.pth"
+
+NUM_WORKERS: 4
